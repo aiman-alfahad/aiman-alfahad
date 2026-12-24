@@ -10,7 +10,7 @@
 
 ## 👋 Hi, I'm Aiman Al-Fahad
 
-Telecommunications & IT engineer with an **M.Sc. in Networks & Telecommunications** (USTO-MB, Oran, Algeria), based in **Cairo, Egypt**.
+Telecommunications & IT engineer with an **M.Sc. in Networks & Telecommunications** (USTO-MB, Oran, Algeria).
 I build simulations and machine-learning tools for wireless networks, and I have a background in computer vision for biometric security.
 
 ## 📡 Research interests
