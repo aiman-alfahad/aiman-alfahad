@@ -49,6 +49,7 @@ Each project is runnable Python code with tests, and has an interactive demo tha
 | [modulation-classification-dl](https://github.com/aiman-alfahad/modulation-classification-dl) | Automatic modulation classification from I/Q signals using higher-order cumulants and neural networks, with accuracy vs SNR | [▶ Open](https://aiman-alfahad.github.io/modulation-classification-dl/) |
 | [face-anti-spoofing](https://github.com/aiman-alfahad/face-anti-spoofing) | Colour-texture (LBP) face presentation-attack detection with ISO/IEC 30107-3 metrics (APCER, BPCER, ACER) | [▶ Open](https://aiman-alfahad.github.io/face-anti-spoofing/) |
 | [face-recognition-biometrics](https://github.com/aiman-alfahad/face-recognition-biometrics) | Face recognition (Eigenfaces, Fisherfaces, LBPH) on real ORL faces with ROC/DET/EER evaluation and cancelable BioHash template protection | [▶ Open](https://aiman-alfahad.github.io/face-recognition-biometrics/) |
+| [python-tcp-chat](https://github.com/aiman-alfahad/python-tcp-chat) | Multi-user TCP group chat with a threaded Python server, unique user IDs and UTF-8 messaging | [▶ Open](https://aiman-alfahad.github.io/python-tcp-chat/) |
 
 ## 📄 Publication
 
