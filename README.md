@@ -1,25 +1,45 @@
-# Hi, I'm Aiman Al-Fahad 👋
+<p align="center">
+  <img src="assets/banner.jpg" alt="Aiman Al-Fahad, Telecommunications & IT Engineer" width="100%"/>
+</p>
 
-Telecommunications engineer with an **M.Sc. in Networks & Telecommunications** (USTO-MB, Oran, Algeria), based in **Cairo, Egypt**.
+<p align="center">
+  <a href="mailto:aimantelecom25@gmail.com"><img src="https://img.shields.io/badge/Email-1e88e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/aimanal-fahad"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://aiman-alfahad.github.io/cell-site-traffic-sim/"><img src="https://img.shields.io/badge/Live%20demo-0d47a1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"/></a>
+</p>
+
+## 👋 Hi, I'm Aiman Al-Fahad
+
+Telecommunications & IT engineer with an **M.Sc. in Networks & Telecommunications** (USTO-MB, Oran, Algeria), based in **Cairo, Egypt**.
 I build simulations and machine-learning tools for wireless networks, and I have a background in computer vision for biometric security.
 
-### Research interests
+## 📡 Research interests
+
 - AI for wireless communications
 - 5G/6G and Open RAN
 - Radio resource allocation and QoS
 - Machine learning and deep learning
 - Computer vision and biometric security (face anti-spoofing)
 
-### Skills
-| Area | Tools |
-|---|---|
-| Programming | Python, C++, MATLAB, R |
-| ML / DL | TensorFlow, PyTorch, NumPy, pandas |
-| Computer vision | OpenCV |
-| Network simulation | OMNeT++, GNS3 |
-| Transport networks | Optical fiber, SDH, DWDM |
+## 🛠️ Skills
 
-### Projects
+<p>
+  <img src="https://img.shields.io/badge/Python-0b3d91?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-0b3d91?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/MATLAB-0b3d91?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/R-0b3d91?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+  <img src="https://img.shields.io/badge/TensorFlow-1565c0?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/PyTorch-1565c0?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/NumPy-1565c0?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/pandas-1565c0?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/OpenCV-1565c0?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/OMNeT%2B%2B-0d47a1?style=for-the-badge&logo=cisco&logoColor=white" alt="OMNeT++"/>
+  <img src="https://img.shields.io/badge/GNS3-0d47a1?style=for-the-badge&logo=cisco&logoColor=white" alt="GNS3"/>
+  <img src="https://img.shields.io/badge/Fiber%20%7C%20SDH%20%7C%20DWDM-0d47a1?style=for-the-badge&logo=lightning&logoColor=white" alt="Fiber %7C SDH %7C DWDM"/>
+</p>
+
+## 🚀 Projects
+
 Each project is runnable Python code with tests, and has an interactive demo that runs in your browser.
 
 | Repository | Description | Live demo |
@@ -29,11 +49,10 @@ Each project is runnable Python code with tests, and has an interactive demo tha
 | [modulation-classification-dl](https://github.com/aiman-alfahad/modulation-classification-dl) | Automatic modulation classification from I/Q signals using higher-order cumulants and neural networks, with accuracy vs SNR | [▶ Open](https://aiman-alfahad.github.io/modulation-classification-dl/) |
 | [face-anti-spoofing](https://github.com/aiman-alfahad/face-anti-spoofing) | Colour-texture (LBP) face presentation-attack detection with ISO/IEC 30107-3 metrics (APCER, BPCER, ACER) | [▶ Open](https://aiman-alfahad.github.io/face-anti-spoofing/) |
 
-### Publication
+## 📄 Publication
+
 - IWAISCA 2020: CNN-based face anti-spoofing
 
-### Languages
-Arabic (native) · English · French
+## 🌍 Languages
 
-### Contact
-📧 aimantelecom25@gmail.com
+Arabic (native) · English · French
