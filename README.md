@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:aimantelecom25@gmail.com"><img src="https://img.shields.io/badge/Email-2ea44f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/aimanal-fahad"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aimanal-fahad"><img src="https://img.shields.io/badge/LinkedIn-1b7a3e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://aiman-alfahad.github.io/cell-site-traffic-sim/"><img src="https://img.shields.io/badge/Live%20demo-14532d?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"/></a>
 </p>
 
