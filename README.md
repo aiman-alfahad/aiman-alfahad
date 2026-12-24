@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Aiman Al-Fahad, Telecommunications & Networks Engineer" width="100%"/>
+  <img src="assets/banner-green.png" alt="Aiman Al-Fahad, Telecommunications & Networks Engineer" width="100%"/>
 </p>
 
 <p align="center">
