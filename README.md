@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Aiman Al-Fahad, Telecommunications & IT Engineer" width="100%"/>
+  <img src="assets/banner.png" alt="Aiman Al-Fahad, Telecommunications & Networks Engineer" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="mailto:aimantelecom25@gmail.com"><img src="https://img.shields.io/badge/Email-1e88e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:aimantelecom25@gmail.com"><img src="https://img.shields.io/badge/Email-2ea44f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/aimanal-fahad"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://aiman-alfahad.github.io/cell-site-traffic-sim/"><img src="https://img.shields.io/badge/Live%20demo-0d47a1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"/></a>
+  <a href="https://aiman-alfahad.github.io/cell-site-traffic-sim/"><img src="https://img.shields.io/badge/Live%20demo-14532d?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo"/></a>
 </p>
 
 ## 👋 Hi, I'm Aiman Al-Fahad
@@ -24,18 +24,18 @@ I build simulations and machine-learning tools for wireless networks, and I have
 ## 🛠️ Skills
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0b3d91?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-0b3d91?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/MATLAB-0b3d91?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/R-0b3d91?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/TensorFlow-1565c0?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-1565c0?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/NumPy-1565c0?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/pandas-1565c0?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/OpenCV-1565c0?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/OMNeT%2B%2B-0d47a1?style=for-the-badge&logo=cisco&logoColor=white" alt="OMNeT++"/>
-  <img src="https://img.shields.io/badge/GNS3-0d47a1?style=for-the-badge&logo=cisco&logoColor=white" alt="GNS3"/>
-  <img src="https://img.shields.io/badge/Fiber%20%7C%20SDH%20%7C%20DWDM-0d47a1?style=for-the-badge&logo=lightning&logoColor=white" alt="Fiber %7C SDH %7C DWDM"/>
+  <img src="https://img.shields.io/badge/Python-1b7a3e?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-1b7a3e?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/MATLAB-1b7a3e?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/R-1b7a3e?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+  <img src="https://img.shields.io/badge/TensorFlow-2e9e55?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/PyTorch-2e9e55?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/NumPy-2e9e55?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/pandas-2e9e55?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/OpenCV-2e9e55?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/OMNeT%2B%2B-14532d?style=for-the-badge&logo=cisco&logoColor=white" alt="OMNeT++"/>
+  <img src="https://img.shields.io/badge/GNS3-14532d?style=for-the-badge&logo=cisco&logoColor=white" alt="GNS3"/>
+  <img src="https://img.shields.io/badge/Fiber%20%7C%20SDH%20%7C%20DWDM-14532d?style=for-the-badge&logo=lightning&logoColor=white" alt="Fiber %7C SDH %7C DWDM"/>
 </p>
 
 ## 🚀 Projects
