@@ -51,6 +51,7 @@ Each project is runnable Python code with tests, and has an interactive demo tha
 | [face-recognition-biometrics](https://github.com/aiman-alfahad/face-recognition-biometrics) | Face recognition (Eigenfaces, Fisherfaces, LBPH) on real ORL faces with ROC/DET/EER evaluation and cancelable BioHash template protection | [▶ Open](https://aiman-alfahad.github.io/face-recognition-biometrics/) |
 | [python-tcp-chat](https://github.com/aiman-alfahad/python-tcp-chat) | Multi-user TCP group chat with a threaded Python server, unique user IDs and UTF-8 messaging | [▶ Open](https://aiman-alfahad.github.io/python-tcp-chat/) |
 | [drone-sound-classification](https://github.com/aiman-alfahad/drone-sound-classification) | Drone vs background noise classification from WAV clips using normalized autocorrelation and logistic regression | [▶ Open](https://aiman-alfahad.github.io/drone-sound-classification/) |
+| [face-recognition-desktop](https://github.com/aiman-alfahad/face-recognition-desktop) | Local webcam enrollment and face recognition using OpenCV LBPH, Tkinter and SQLite, with a portable Windows build | [▶ Open](https://aiman-alfahad.github.io/face-recognition-desktop/) |
 
 ## 📄 Publication
 
