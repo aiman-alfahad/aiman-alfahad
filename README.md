@@ -53,6 +53,8 @@ Each project is runnable Python code with tests, and has an interactive demo tha
 | [drone-sound-classification](https://github.com/aiman-alfahad/drone-sound-classification) | Drone vs background noise classification from WAV clips using normalized autocorrelation and logistic regression | [▶ Open](https://aiman-alfahad.github.io/drone-sound-classification/) |
 | [face-recognition-desktop](https://github.com/aiman-alfahad/face-recognition-desktop) | Local webcam enrollment and face recognition using OpenCV LBPH, Tkinter and SQLite, with a portable Windows build | [▶ Open](https://aiman-alfahad.github.io/face-recognition-desktop/) |
 
+[Original webcam applications](https://github.com/aiman-alfahad/face-recognition-original) — Face_Aiman_v1 and FACRECOGNATION with MySQL. [Windows releases](https://github.com/aiman-alfahad/face-recognition-original/releases).
+
 ## 📄 Publication
 
 - IWAISCA 2020: CNN-based face anti-spoofing
