@@ -53,6 +53,7 @@ Each project is runnable Python code with tests, and has an interactive demo tha
 | [python-tcp-chat](https://github.com/aiman-alfahad/python-tcp-chat) | Multi-user TCP group chat with a threaded Python server, unique user IDs and UTF-8 messaging | [▶ Open](https://aiman-alfahad.github.io/python-tcp-chat/) |
 | [drone-sound-classification](https://github.com/aiman-alfahad/drone-sound-classification) | Drone vs background noise classification from WAV clips using normalized autocorrelation and logistic regression | [▶ Open](https://aiman-alfahad.github.io/drone-sound-classification/) |
 | [face-recognition-desktop](https://github.com/aiman-alfahad/face-recognition-desktop) | Local webcam enrollment and face recognition using OpenCV LBPH, Tkinter and SQLite, with a portable Windows build | [▶ Open](https://aiman-alfahad.github.io/face-recognition-desktop/) |
+| [factorygate-hr-pro](https://github.com/aiman-alfahad/factorygate-hr-pro) | Bilingual Windows HR and attendance system with automatic face check-in, shift rules, payroll estimates and ZKTeco / BioTime imports | [▶ Open](https://aiman-alfahad.github.io/factorygate-hr-pro/) |
 
 [Original webcam applications](https://github.com/aiman-alfahad/face-recognition-original) — Face_Aiman_v1 and FACRECOGNATION with MySQL. [Windows releases](https://github.com/aiman-alfahad/face-recognition-original/releases).
 
